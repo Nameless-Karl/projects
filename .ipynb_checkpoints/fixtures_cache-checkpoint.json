@@ -1,0 +1,72 @@
+[
+    {
+        "Fixture": "Burnley FC vs Chelsea FC",
+        "Home_Last_10": "2-0, 3-2, 0-1, 1-1, 5-1, 2-1, 2-0, 2-3, 0-2, 3-2",
+        "Away_Last_10": "2-1, 1-3, 1-0, 2-1, 0-3, 5-1, 1-2, 0-1, 2-2, 3-0",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League"
+    },
+    {
+        "Fixture": "AFC Bournemouth vs West Ham United FC",
+        "Home_Last_10": "1-0, 0-1, 2-1, 0-0, 2-2, 3-1, 3-3, 2-0, 3-1, 4-0",
+        "Away_Last_10": "1-5, 0-3, 0-3, 1-2, 1-1, 2-0, 0-2, 2-1, 3-1, 3-2",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Brighton & Hove Albion FC vs Brentford FC",
+        "Home_Last_10": "2-0, 2-1, 2-1, 2-2, 1-3, 1-1, 2-1, 4-2, 3-0, 0-0",
+        "Away_Last_10": "1-0, 2-1, 2-2, 3-1, 3-1, 0-1, 0-2, 3-2, 2-0, 3-1",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Fulham FC vs Sunderland AFC",
+        "Home_Last_10": "1-1, 2-0, 1-0, 3-1, 3-1, 3-1, 0-1, 2-1, 3-0, 2-0",
+        "Away_Last_10": "2-0, 2-1, 0-0, 1-1, 0-1, 2-0, 2-0, 1-2, 1-1, 2-2",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Liverpool FC vs Nottingham Forest FC",
+        "Home_Last_10": "2-1, 2-1, 1-0, 2-1, 1-2, 1-5, 3-2, 2-0, 1-0, 3-0",
+        "Away_Last_10": "1-1, 0-3, 3-0, 1-1, 0-1, 2-0, 0-3, 2-0, 2-2, 3-1",
+        "Home_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Wolverhampton Wanderers FC vs Crystal Palace FC",
+        "Home_Last_10": "1-0, 2-3, 1-0, 1-3, 1-1, 1-1, 2-0, 2-3, 3-0, 3-0",
+        "Away_Last_10": "1-1, 0-3, 0-0, 1-2, 2-1, 2-1, 3-3, 1-0, 2-0, 0-0",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Newcastle United FC vs Manchester City FC",
+        "Home_Last_10": "0-0, 1-2, 0-4, 2-0, 2-1, 3-0, 2-1, 3-1, 2-0, 3-1",
+        "Away_Last_10": "1-1, 5-1, 2-2, 0-1, 2-0, 0-2, 1-0, 3-1, 4-1, 3-0",
+        "Home_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League"
+    },
+    {
+        "Fixture": "Leeds United FC vs Aston Villa FC",
+        "Home_Last_10": "5-0, 0-0, 1-0, 1-3, 2-2, 1-2, 2-0, 2-1, 3-0, 3-1",
+        "Away_Last_10": "1-0, 0-3, 0-0, 1-1, 3-1, 2-1, 1-2, 1-0, 2-0, 4-0",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    },
+    {
+        "Fixture": "Arsenal FC vs Tottenham Hotspur FC",
+        "Home_Last_10": "1-1, 1-2, 2-0, 2-0, 0-1, 4-0, 1-0, 0-2, 0-3, 2-2",
+        "Away_Last_10": "2-2, 1-1, 2-2, 1-2, 1-2, 0-0, 0-3, 0-1, 4-0, 2-2",
+        "Home_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League, Premier League, UEFA Champions League, Premier League"
+    },
+    {
+        "Fixture": "Manchester United FC vs Everton FC",
+        "Home_Last_10": "1-1, 3-2, 3-0, 2-1, 3-1, 2-0, 1-2, 4-2, 2-2, 2-2",
+        "Away_Last_10": "2-0, 2-3, 0-0, 2-1, 1-1, 2-1, 2-0, 0-3, 1-1, 2-0",
+        "Home_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League",
+        "Away_Competitions": "Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League, Premier League"
+    }
+]
